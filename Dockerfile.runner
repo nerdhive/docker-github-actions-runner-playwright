@@ -1,4 +1,4 @@
-FROM myoung34/github-runner:ubuntu-noble
+FROM myoung34/github-runner:ubuntu-noble@sha256:a69072369212bf0996ef1c54b6361f9a8f462367bbf4a0f7df5d57fb64279a5a
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
